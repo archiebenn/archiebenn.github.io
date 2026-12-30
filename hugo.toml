@@ -3,6 +3,8 @@ locale = 'en-gb'
 title = 'Archie Benn, Eco-Gardener'
 theme = 'stacknote'
 
+# run hugo server and check at http://localhost:1313/ for live changes
+
 # menu and pages - each url is relative to content/ directory  
 [menu]
   [[menu.main]]
