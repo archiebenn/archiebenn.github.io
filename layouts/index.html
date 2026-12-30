@@ -28,24 +28,9 @@
     </div>
   </section>
 
-  <!-- FEATURED -->
-  {{ if gt (len $sorted) 0 }}<section class="section">
-    <div class="container">
-      {{ range $featured }}<a class="featured__card{{ if not .Params.cover.image }} is-text-only{{ end }}" href="{{ .RelPermalink }}">
-        <div class="featured__text">
-          <div class="featured__tag">Featured project</div>
-          <h2 class="featured__title">{{ .Title }}</h2>
-          <p class="featured__excerpt">{{ .Description | default .RawSummary | default .Summary | plainify | truncate 150 }}</p>
-          <div class="featured__meta">{{ partial "post-meta.html" . }}</div>
-          <div class="featured__more">{{ i18n "continueReading" }} →</div>
-        </div>
-        {{ partial "post-cover.html" (dict "page" . "class" "featured__image" "eager" true) }}
-      </a>{{ else }}<div class="empty-state">{{ i18n "noArticles" }}</div>{{ end }}
-    </div>
-  </section>{{ end }}
 
   <!-- LATEST -->
-  {{ if gt (len $rest) 0 }}<section class="section">
+  {{ if gt (len $rest) 0 }}<section class="section section--latest">
     <div class="container">
       <div class="section__head">
         <h2 class="section__title">More projects</h2>
@@ -62,23 +47,17 @@
     </div>
   </section>{{ end }}
 
-  <!-- TOPICS -->
-  {{ if and (ne .Site.Params.showTopics false) (gt (len $matureTags) 0) }}<section class="topics">
-    <div class="container">
-      <div class="topics__head">{{ i18n "browseTopics" }}</div>
-      <div class="chips">
-        {{ range first 12 $matureTags }}
-          <a class="chip" href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
-        {{ end }}
-      </div>
-    </div>
-  </section>{{ end }}
-
   <!-- ABOUT -->
   {{ if and (ne .Site.Params.showAbout false) .Site.Params.aboutIntro }}<section class="section">
     <div class="container">
       <div class="about__card">
-        <div class="about__avatar" aria-hidden="true">{{ .Site.Params.authorInitials | default "SN" }}</div>
+        <div class="about__avatar">
+          {{ with .Site.Params.authorImage }}
+          <img src="{{ . | relURL }}" alt="{{ $.Site.Title }}">
+          {{ else }}
+          <span aria-hidden="true">{{ $.Site.Params.authorInitials | default "SN" }}</span>
+          {{ end }}
+        </div>
         <div class="about__body">
           <h2 class="about__title">{{ i18n "about" }}</h2>
           <p class="about__text">{{ .Site.Params.aboutIntro }}</p>
@@ -88,6 +67,18 @@
             {{ with .Site.Params.email }}<a class="about__link" href="mailto:{{ . }}">{{ i18n "email" }} →</a>{{ end }}
           </div>
         </div>
+      </div>
+    </div>
+  </section>{{ end }}
+
+  <!-- TOPICS -->
+  {{ if and (ne .Site.Params.showTopics false) (gt (len $matureTags) 0) }}<section class="topics">
+    <div class="container">
+      <div class="topics__head">{{ i18n "browseTopics" }}</div>
+      <div class="chips">
+        {{ range first 12 $matureTags }}
+          <a class="chip" href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
+        {{ end }}
       </div>
     </div>
   </section>{{ end }}

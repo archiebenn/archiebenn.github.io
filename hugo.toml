@@ -1,17 +1,19 @@
 baseURL = 'https://archiebenn.github.io/'
 locale = 'en-gb'
-title = 'Archie Benn Eco-Gardens'
+title = 'AB Eco-Gardens'
 theme = 'stacknote'
 
 [params]
   showNewsletter = false
+  showToc = false
   email = "archiesnbenn@gmail.com"
   homeEyebrow = "ECO-GARDENING IN BRISTOL"
-  homeTitle = "Gardens with room for nature."
-  homeIntro = "I'm Archie, an ecology-focused gardener based in Bristol with a background in biology and ecology. Here I share practical projects and science for creating gardens that support wildlife."
+  homeTitle = "Ecology-first Gardens"
+  homeIntro = "I'm Archie, a gardener based in Bristol with a background in biology and ecology. Here I share practical projects and science for creating climate-resilient gardens that support wildlife."
   mainSection = "portfolio"
-  aboutIntro = "I bring ecological research and hands-on gardening together, with a focus on small urban spaces and the wildlife they can support."
+  aboutIntro = "I bring ecological research from my PhD in Biology and hands-on gardening together, with a focus on smaller urban spaces and the wildlife these spaces can support."
   authorInitials = "AB"
+  authorImage = "/images/me.jpeg"
   authorPage = "/about/"
 
 # run hugo server and check at http://localhost:1313/ for live changes
@@ -35,12 +37,14 @@ theme = 'stacknote'
     identifier = "portfolio"
     name = "Portfolio"
     url = "/portfolio/"
-    parent = "work" 
+    parent = "work"
+    weight = 1
   [[menu.main]]
     identifier = "case_studies"
     name = "Case Studies"
     url = "/case_studies/"
-    parent = "work"        
+    parent = "work"
+    weight = 2
 
   # GARDEN ECOLOGY
   [[menu.main]]

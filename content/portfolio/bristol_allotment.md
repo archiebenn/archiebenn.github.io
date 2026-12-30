@@ -3,13 +3,12 @@ author: "Archie Benn"
 title: "The Bristol Allotment"
 date: "2026-12-30"
 cover:
-  image: "/images/allotment/early_allotment.jpeg"
+  image: "/images/allotment/allotment.jpeg"
   alt: "Two people clearing an allotment plot in Bristol"
 summary: "Taking over a Bristol Allotment"
 tags: 
 - gardening
-- ecology
-
+- compost
 ---
 
 I first applied to an allotment in Bristol during the second year of my undergraduate degree, in late 2020. Five years later, having just moved back to Bristol after some time living at home in Devon, I received an email stating that i was approaching the top of the waiting list for a plot.
@@ -22,4 +21,4 @@ Two friends agreed to join me in the undertaking, and so we decided to split the
 
 {{< figure src="/images/allotment/early_allotment2.jpeg" alt="Allotment" caption="Discovering the raised beds (January 2026)." >}}
 
-{{< figure src="/images/allotment/early_allotment3.jpeg" alt="Allotment" caption="Clearer-looking plot (March 2026)." >}}
+{{< figure src="/images/allotment/early_allotment3.jpeg" alt="Allotment" caption="Fixing up some of the beds (March 2026)." >}}

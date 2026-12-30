@@ -1,6 +1,6 @@
 ---
 author: "Archie Benn"
-title: "ortfolio"
+title: "Portfolio"
 ---
 
 Documentation of gardens through photos.
