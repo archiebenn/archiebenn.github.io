@@ -1,6 +1,6 @@
 ---
 author: "Archie Benn"
-title: "Compost"
+title: "Composting"
 date: "2026-12-30"
 tags: 
 - gardening

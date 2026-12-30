@@ -1,5 +1,9 @@
+:root {
+  --paper: #e6f0e0;
+}
+
 .site-header {
-  background: rgba(225, 235, 219, .97);
+  background: var(--paper);
 }
 
 .nav__dropdown {
@@ -63,7 +67,7 @@
   display: grid;
   border: .09375rem solid var(--line);
   border-radius: var(--radius);
-  background: var(--paper);
+  background: var(--card);
   box-shadow: 0 .5rem 1rem rgba(31, 27, 22, .12);
 }
 
@@ -106,5 +110,9 @@
   .nav__submenu-items {
     inset-inline: 0;
     min-width: 0;
+  }
+
+  .site-header .nav {
+    background: var(--paper);
   }
 }
