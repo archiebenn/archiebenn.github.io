@@ -1,5 +1,6 @@
 ---
 author: "Archie Benn"
+title: "Contact"
 ---
 ## Get in touch
 
