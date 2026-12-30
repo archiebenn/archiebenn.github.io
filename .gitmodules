@@ -1,6 +1,3 @@
 [submodule "themes/maverick"]
 	path = themes/maverick
 	url = https://github.com/canhtran/maverick.git
-[submodule "themes/stacknote"]
-	path = themes/stacknote
-	url = https://github.com/myimilo/hugo-theme-stacknote.git
