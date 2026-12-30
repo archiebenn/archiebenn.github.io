@@ -1,0 +1,37 @@
+baseURL = 'https://archiebenn.github.io/'
+locale = 'en-gb'
+title = 'Archie Benn, Eco-Gardener'
+theme = 'stacknote'
+
+# menu and pages - each url is relative to content/ directory  
+[menu]
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 1                  # 1st on menu bar
+  [[menu.main]]
+    identifier = "portfolio"
+    name = "Portfolio"
+    url = "/portfolio/"
+    weight = 2                  # 2nd on menu bar ... etc.
+  [[menu.main]]
+    identifier = "contact"
+    name = "Contact"
+    url = "/contact/"
+    weight = 3
+  [[menu.main]]
+    identifier = "garden ecology"
+    name = "Garden Ecology"
+    url = "/garden_ecology/"
+    weight = 4
+  [[menu.main]]
+    identifier = "books"
+    name = "Books"
+    url = "/books/"
+    weight = 5
+[[menu.main]]
+    identifier = "cycling"
+    name = "Cycling"
+    url = "/cycling/"
+    weight = 6
