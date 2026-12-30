@@ -4,6 +4,7 @@ title = 'AB Eco-Gardens'
 theme = 'stacknote'
 
 [params]
+  favicon = "/favicon.png"
   showNewsletter = false
   showToc = false
   email = "archiesnbenn@gmail.com"
@@ -11,7 +12,7 @@ theme = 'stacknote'
   homeTitle = "Ecology-first Gardens"
   homeIntro = "I'm Archie, a gardener based in Bristol with a background in biology and ecology. Here I share practical projects and science for creating climate-resilient gardens that support wildlife."
   mainSection = "portfolio"
-  aboutIntro = "I bring ecological research from my PhD in Biology and hands-on gardening together, with a focus on smaller urban spaces and the wildlife these spaces can support."
+  aboutIntro = "I bring ecological research from my PhD in Biology and hands-on gardening together, with a focus on smaller urban spaces and the biodiversity these spaces can support."
   authorInitials = "AB"
   authorImage = "/images/me.jpeg"
   authorPage = "/about/"
