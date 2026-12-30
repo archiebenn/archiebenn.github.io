@@ -26,17 +26,22 @@ theme = 'stacknote'
     url = "/contact/"
     weight = 3
   [[menu.main]]
+    identifier = "research"
+    name = "Research"
+    url = "/research/"
+    weight = 4
+  [[menu.main]]
     identifier = "garden ecology"
     name = "Garden Ecology"
     url = "/garden_ecology/"
-    weight = 4
+    weight = 5
   [[menu.main]]
     identifier = "books"
     name = "Books"
     url = "/books/"
-    weight = 5
+    weight = 6
 [[menu.main]]
     identifier = "cycling"
     name = "Cycling"
     url = "/cycling/"
-    weight = 6
+    weight = 7
