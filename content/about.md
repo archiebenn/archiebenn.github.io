@@ -7,6 +7,10 @@ tags:
 - ecology
 ---
 
-## Archie Benn  
+## Gardening for Science
+
+With a background in science, and currently pursuing a PhD in ecology, I aim to bring an ecology-first mindset to gardens in the Bristol area.
+
+![Archie Benn](/images/me.jpeg)
 
 testing this .md page. will eventuallys et this up to be an about page on me
