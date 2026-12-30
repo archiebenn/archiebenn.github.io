@@ -1,8 +1,5 @@
----
-author: "Archie Benn"
-title: "Contact"
-date: "2026-12-30"
-tags: 
-- gardening
-- ecology
----
+## Get in touch
+
+Interested in ecology-minded gardening in Bristol? Please feel free to contact me by email below.
+
+[Email me](mailto:archiesnbenn@gmail.com)
