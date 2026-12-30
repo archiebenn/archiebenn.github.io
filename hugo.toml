@@ -1,10 +1,18 @@
 baseURL = 'https://archiebenn.github.io/'
 locale = 'en-gb'
-title = 'Archie Benn, Eco-Gardener'
+title = 'Archie Benn Eco-Gardens'
 theme = 'stacknote'
 
 [params]
   showNewsletter = false
+  email = "archiesnbenn@gmail.com"
+  homeEyebrow = "ECO-GARDENING IN BRISTOL"
+  homeTitle = "Gardens with room for nature."
+  homeIntro = "I'm Archie, an ecology-focused gardener based in Bristol with a background in biology and ecology. Here I share practical projects and science for creating gardens that support wildlife."
+  mainSection = "portfolio"
+  aboutIntro = "I bring ecological research and hands-on gardening together, with a focus on small urban spaces and the wildlife they can support."
+  authorInitials = "AB"
+  authorPage = "/about/"
 
 # run hugo server and check at http://localhost:1313/ for live changes
 
@@ -18,12 +26,21 @@ theme = 'stacknote'
     url = "/about/"
     weight = 1                  # 1st on menu bar
 
-  # PORTFOLIO
+  # WORK
+  [[menu.main]]
+    identifier = "work"
+    name = "Work"
+    weight = 2
   [[menu.main]]
     identifier = "portfolio"
     name = "Portfolio"
     url = "/portfolio/"
-    weight = 2                  # 2nd on menu bar ... etc.
+    parent = "work" 
+  [[menu.main]]
+    identifier = "case_studies"
+    name = "Case Studies"
+    url = "/case_studies/"
+    parent = "work"        
 
   # GARDEN ECOLOGY
   [[menu.main]]
@@ -39,23 +56,3 @@ theme = 'stacknote'
     url = "/contact/"
     weight = 4
 
-  # OTHERS
-  [[menu.main]]
-    identifier = "interests"
-    name = "Interests"
-    weight = 5
-  [[menu.main]]
-    identifier = "cycling"
-    name = "Cycling"
-    url = "/cycling/"
-    parent =  "interests"
-  [[menu.main]]
-    identifier = "books"
-    name = "Books"
-    url = "/books/"
-    parent =  "interests"
-  [[menu.main]]
-    identifier = "research"
-    name = "Research"
-    url = "/research/"
-    parent = "interests"
